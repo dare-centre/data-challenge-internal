@@ -1,0 +1,3 @@
+[codespell]
+ignore-regex = [A-Za-z0-9+/=]{200,}
+skip = */01_Data_Challenge.html
